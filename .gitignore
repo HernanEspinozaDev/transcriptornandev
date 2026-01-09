@@ -1,0 +1,22 @@
+# Python Environments
+transcriptor-env/
+__pycache__/
+*.pyc
+
+# Output Files (Media & Text)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+transcripcion.txt
+subtitulos.srt
+*.srt
+
+# System
+.DS_Store
